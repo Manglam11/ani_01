@@ -5,3 +5,6 @@ __pycache__/
 # IDE
 .idea/
 .vscode/
+
+# Api Keys
+.env
