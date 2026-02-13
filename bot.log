@@ -1,0 +1,6 @@
+2026-02-13 17:44:15,826 - INFO - CLI request: Namespace(symbol='BTCUSDT', side='BUY', type='MARKET', quantity=0.002, price=None)
+2026-02-13 17:44:16,846 - INFO - Placing MARKET order BUY BTCUSDT qty=0.002
+2026-02-13 17:44:17,666 - INFO - Order success: {'orderId': 12242225876, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJaa5a0a915e9a350e99dd18', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770984854680}
+2026-02-13 17:44:54,113 - INFO - CLI request: Namespace(symbol='BTCUSDT', side='SELL', type='LIMIT', quantity=0.002, price=60000.0)
+2026-02-13 17:44:54,940 - INFO - Placing LIMIT order SELL BTCUSDT qty=0.002 price=60000.0
+2026-02-13 17:44:55,641 - ERROR - Limit order failed: APIError(code=-4024): Limit price can't be lower than 63616.42.
