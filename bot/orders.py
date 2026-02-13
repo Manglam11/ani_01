@@ -1,4 +1,5 @@
 import logging
+from bot import logging_config
 from bot.client import get_client
 
 logger = logging.getLogger(__name__)
@@ -48,17 +49,3 @@ def place_limit_order(symbol: str, side: str, quantity: float, price: float):
         raise
 
 
-if __name__ == "__main__":
-    logging.basicConfig(
-        filename="bot.log",
-        level=logging.INFO,
-        format="%(asctime)s - %(levelname)s - %(message)s"
-    )
-
-    print("Testing orders...")
-
-    m = place_market_order("BTCUSDT", "BUY", 0.002)
-    print("Market:", m)
-
-    l = place_limit_order("BTCUSDT", "BUY", 0.002, 50000)
-    print("Limit:", l)

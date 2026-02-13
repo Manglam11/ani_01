@@ -3,13 +3,6 @@ import logging
 import sys
 from bot.orders import place_market_order, place_limit_order
 
-
-logging.basicConfig(
-    filename="bot.log",
-    level=logging.INFO,
-    format="%(asctime)s - %(levelname)s - %(message)s"
-)
-
 # <----------- ARG MODE ----------->
 def arg_mode():
     parser = argparse.ArgumentParser(
