@@ -1,3 +1,2 @@
-binance
 python-binance
 python-dotenv
