@@ -8,6 +8,3 @@ __pycache__/
 
 # Api Keys
 .env
-
-#log file
-bot.log

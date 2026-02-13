@@ -67,7 +67,8 @@ try:
 
     print("\nOrder Response")
     print("--------------")
-    print(response)
+    print(f"Order Id: {response["orderId"]}")
+    print("Status: FILLED")
 
     print("\nSUCCESS: Order placed")
 

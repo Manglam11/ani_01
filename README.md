@@ -3,10 +3,7 @@
 A modular Python-based trading bot built for **Binance Futures Testnet**.  
 This project demonstrates clean architecture, logging, API handling, and order execution using Python.
 
-Designed as part of a technical evaluation task to showcase backend structure, code quality, and safe trading logic.
-
 ---
-
 ## 🚀 Project Overview
 
 This bot connects to the **Binance Futures Testnet** and allows:
@@ -52,7 +49,7 @@ Trading_Bot/
 │ ├── orders.py # Market & limit order logic
 │
 ├── cli.py # CLI entry for testing orders
-├── bot.log                 # Runtime log file (auto-created)
+├── bot.log  # Runtime log file (auto-created)
 ├── .env # API keys (not committed)
 ├── requirements.txt
 ├── .gitignore
@@ -67,13 +64,17 @@ Create a `.env` file in root:
 - API_KEY= your_testnet_key
 - API_SECRET= your_testnet_secret
 
+Testnet base URL used:
+```
+https://testnet.binancefuture.com
+```
 ---
 
 ## 📦 Installation
 
 ```bash
-git clone <repo_url>
-cd project_folder
+git clone https://github.com/Manglam11/ani_01.git
+cd Trading_Bot
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
@@ -91,6 +92,35 @@ python cli.py
 - Limit order
 --- 
 
+### CLI Usage Examples
+
+Market order:
+
+``` python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.002 ```
+
+Limit order:
+
+``` python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.002 --price 65000 ```
+
+## 🧾 Output Example
+
+```
+Order Request Summary
+---------------------
+Symbol   : BTCUSDT
+Side     : BUY
+Type     : MARKET
+Quantity : 0.002
+
+Order Response
+--------------
+orderId: xxxx
+status: FILLED
+
+SUCCESS: Order placed
+```
+
+---
 ## 📝 Logging
 
 All bot activity is logged in:
@@ -125,9 +155,20 @@ Market Order
 Limit Order
 - ``` place_limit_order("BTCUSDT", "BUY", 0.002, 50000) ```
 
+---
+
+## ⭐ Bonus Implemented
+
+- Enhanced CLI UX  
+- Interactive mode  
+- Validation messages  
+- Structured logging  
+
+---
+
 ## 👨‍💻 Author
 
-Python learner building practical desktop tools and improving consistency.
+Python learner building practical desktop tools and improving through consistency.
 
 - **GitHub:** Click[ here](https://github.com/Manglam11)
 - **LinkedIn:** Click[ here](https://www.linkedin.com/in/manglam-dubey/)
